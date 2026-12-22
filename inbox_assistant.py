@@ -36,6 +36,9 @@ if __name__ == "__main__":
     try:
         while True:
             message = input("> ")
+            
+            if not message:
+                continue
 
             answers = ask(message, questions)
     
